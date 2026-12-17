@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Karni Yuvak Sangh — unity, brotherhood and community service.">
+  <title>Karni Yuvak Sangh | Official Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Karni Yuvak Sangh home">
+      <span class="brand-mark">KYS</span>
+      <span><strong>KARNI YUVAK SANGH</strong><small>एकता • भाईचारा • सेवा</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#team">Our Team</a>
+      <a href="#activities">Activities</a><a href="#gallery">Gallery</a><a href="#membership">Membership Card</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">जय माँ करणी 🚩</p>
+        <h1>एकता में ही<br><span>शक्ति है।</span></h1>
+        <p class="hero-copy">A community built on unity, brotherhood, respect and positive action.</p>
+        <div class="hero-actions"><a class="btn primary" href="#about">Discover our Sangh</a><a class="btn outline" href="#membership">Create membership card</a></div>
+      </div>
+      <div class="hero-stamp">K<br><small>Y S</small></div>
+    </section>
+
+    <section class="ticker" aria-label="Sangh motto"><span>भाईचारा और एकता ही हमारी शक्ति है</span><b>✦</b><span>मातेश्वरी रो आशीर्वाद सदैव</span><b>✦</b><span>जय माँ करणी</span></section>
+
+    <section class="section intro" id="about">
+      <div class="section-kicker">WHO WE ARE</div>
+      <div class="intro-grid">
+        <div><h2>A bond beyond<br><em>boundaries.</em></h2></div>
+        <div><p class="lead">Karni Yuvak Sangh is a community platform focused on bringing people together through unity, brotherhood and constructive community participation.</p><p>Our aim is to encourage mutual respect, support students and young people, and create opportunities to contribute positively to society. We believe that real strength comes from standing together and working with responsibility.</p></div>
+      </div>
+      <div class="values">
+        <article><span>01</span><h3>एकता</h3><p>Standing together with mutual respect.</p></article>
+        <article><span>02</span><h3>भाईचारा</h3><p>Building trust and strong relationships.</p></article>
+        <article><span>03</span><h3>सेवा</h3><p>Taking positive steps for the community.</p></article>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="section-kicker">THE PEOPLE BEHIND IT</div><h2>Founding <em>Team</em></h2>
+      <p class="section-note">The founders of Karni Yuvak Sangh.</p>
+      <div class="team-grid">
+        <article class="person"><div class="person-avatar">RR</div><h3>Rahul Rathore</h3><p>Founder</p></article>
+        <article class="person"><div class="person-avatar">JS</div><h3>Jaydeep Singh</h3><p>Founder</p></article>
+        <article class="person"><div class="person-avatar">SP</div><h3>Suryapratap</h3><p>Founder</p></article>
+      </div>
+      <p class="small-note">Add verified team roles and member names by editing <code>script.js</code> / this page before publishing.</p>
+    </section>
+
+    <section class="section activities" id="activities">
+      <div class="section-kicker">WHAT WE DO</div><h2>Our <em>Activities</em></h2>
+      <div class="activity-grid">
+        <article><div class="activity-icon">✦</div><h3>Community Meetings</h3><p>Connecting members, sharing ideas and planning constructive initiatives.</p></article>
+        <article><div class="activity-icon">✧</div><h3>Student Support</h3><p>Encouraging learning, guidance and opportunities for young people.</p></article>
+        <article><div class="activity-icon">❖</div><h3>Social Initiatives</h3><p>Promoting participation, cooperation and service in the community.</p></article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-kicker">MOMENTS TOGETHER</div><h2>Our <em>Gallery</em></h2>
+      <p class="section-note">Replace these placeholders with photographs you have permission to publish.</p>
+      <div class="gallery-grid">
+        <label class="gallery-tile"><input type="file" accept="image/*" data-gallery="0"><span>＋<small>Add event photo 01</small></span><img alt="Gallery image 1"></label>
+        <label class="gallery-tile"><input type="file" accept="image/*" data-gallery="1"><span>＋<small>Add event photo 02</small></span><img alt="Gallery image 2"></label>
+        <label class="gallery-tile"><input type="file" accept="image/*" data-gallery="2"><span>＋<small>Add event photo 03</small></span><img alt="Gallery image 3"></label>
+      </div>
+      <p class="small-note">Gallery uploads are only previewed in your browser. To publish photos for everyone, add the image files to the website folder and update the image paths in index.html.</p>
+    </section>
+
+    <section class="section membership-section" id="membership">
+      <div class="section-kicker">MEMBERSHIP CARD MAKER</div><h2>Your card, <em>your preview.</em></h2>
+      <p class="section-note">Enter details and preview a card in this browser. Nothing is submitted to a server or saved to a spreadsheet.</p>
+      <div class="member-layout">
+        <form id="cardForm" class="member-form">
+          <label>Full name<input id="memberName" maxlength="45" placeholder="Enter full name"></label>
+          <label>Mobile number<input id="memberMobile" inputmode="tel" maxlength="16" placeholder="Enter mobile number"></label>
+          <label>Date of birth<input id="memberDob" type="date"></label>
+          <label>Thikana / Address<input id="memberAddress" maxlength="70" placeholder="Enter thikana"></label>
+          <label>Photo<input id="memberPhoto" type="file" accept="image/*"></label>
+          <button class="btn primary" type="submit">Update card preview</button>
+          <p class="form-hint">For privacy, use this feature on your own device. The photo and details stay in this page session only.</p>
+        </form>
+        <div class="card-preview-wrap">
+          <div class="member-card" id="memberCard">
+            <div class="card-top"><span class="mini-mark">KYS</span><div><strong>KARNI YUVAK SANGH</strong><small>जय माँ करणी 🚩</small></div></div>
+            <div class="card-rule"></div>
+            <div class="card-body"><div class="card-details"><small class="card-label">MEMBER</small><h3 id="previewName">Your Name</h3><p><b>Mobile:</b> <span id="previewMobile">—</span></p><p><b>DOB:</b> <span id="previewDob">—</span></p><p class="address-line"><b>Thikana:</b> <span id="previewAddress">—</span></p></div><div class="photo-frame"><img id="previewPhoto" alt="Member photo preview"><span id="photoPlaceholder">PHOTO</span></div></div>
+            <div class="card-bottom">एकता • भाईचारा • सेवा</div>
+          </div>
+          <button class="btn outline print-btn" id="printCard" type="button">Print / Save as PDF</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact"><div><p class="eyebrow">STAY CONNECTED</p><h2>Stronger <em>together.</em></h2><p>For official updates, use the Sangh's verified social channels.</p></div><a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">Open Instagram</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">KYS</span><span><strong>KARNI YUVAK SANGH</strong><small>जय माँ करणी 🚩</small></span></a><p>© <span id="year"></span> Karni Yuvak Sangh. Website managed by its authorized team.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
