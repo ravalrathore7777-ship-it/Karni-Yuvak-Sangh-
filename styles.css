@@ -10,3 +10,21 @@
 .footer-logo{width:42px;height:42px}
 .card-logo{width:48px;height:48px;object-fit:contain;border:1px solid var(--gold);background:#000}
 @media(max-width:650px){.brand-logo{width:43px;height:43px}}
+.whatsapp-join {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  background: #25D366;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.whatsapp-join:hover {
+  background: #128C7E;
+}
